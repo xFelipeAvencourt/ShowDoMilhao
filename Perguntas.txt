@@ -1,0 +1,54 @@
+Nível: Fácil
+Pergunta: Qual é o maior osso do corpo humano?
+Úmero
+Tíbia
+Fêmur
+Fíbula
+Esterno
+Resposta: C
+-------------------------------
+Nível: Fácil
+Pergunta: 5+5 é igual a?
+8
+25
+0
+zero
+10
+Resposta: E
+-------------------------------
+Nível: Médio
+Pergunta: Qual é a capital do Brasil?
+Rio de Janeiro
+São Paulo
+Salvador
+Brasília
+Belo Horizonte
+Resposta: D
+-------------------------------
+Nível: Médio
+Pergunta: Quem pintou a "Mona Lisa"?
+Vincent van Gogh
+Pablo Picasso
+Leonardo da Vinci
+Michelangelo
+Salvador Dalí
+Resposta: C
+-------------------------------
+Nível: Difícil
+Pergunta: Quantos lados tem um triângulo?
+Dois
+Três
+Quatro
+Cinco
+Seis
+Resposta: B
+-------------------------------
+Nível: Difícil
+Pergunta: Quem pintou o teto da Capela Sistina?
+Donatello
+Rafael
+Leonardo da Vinci
+Caravaggio
+Michelangelo
+Resposta: E
+--------------------------------
